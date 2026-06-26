@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Divya Bora 
 
-<!--
-**Codewhizz01/codewhizz01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+***My work centers on full-stack development and AI/ML, with an emphasis on building functional, real-world projects.***
 
-Here are some ideas to get you started:
+###  What I'm working on
+- Building practical full-stack apps with Python, React, and FastAPI
+- Exploring AI/ML through projects involving Scikit-learn, NumPy, and LangChain
+- Strengthening my fundamentals with daily project-based learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  Tech Stack
+**Languages:** Python · JavaScript · HTML · CSS  
+**Libraries/Frameworks:** React · FastAPI · Pandas · NumPy · Scikit-learn  
+**AI/ML:** LangChain · FAISS · OpenAI API  
+**Tools:** Git & GitHub
+
+###  Featured Projects
+- [FullStack-Lab](https://github.com/Codewhizz01/FullStack-Lab) — practice repo for full-stack development
+- [ai-ml-journey](https://github.com/Codewhizz01/ai-ml-journey) — my AI/ML learning log and projects
+- [divya-bora-portfolio](https://github.com/Codewhizz01/divya-bora-portfolio) — my personal portfolio website
+
+### Let's connect
+[LinkedIn](https://www.linkedin.com/in/divya-bora-812b19321) · [Portfolio](https://github.com/Codewhizz01/divya-bora-portfolio) ·
+[Leetcode](https://leetcode.com/u/codewizzz01/)
+
+Driven by curiosity , Grounded in Practical execution
