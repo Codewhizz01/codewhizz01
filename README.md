@@ -14,6 +14,7 @@
 **Tools:** Git & GitHub
 
 ###  Featured Projects
+- [ResumeFlow Landing page](https://codewizz01.github.io/resume-landing/) - Landing page project
 - [FullStack-Lab](https://github.com/Codewhizz01/FullStack-Lab) — practice repo for full-stack development
 - [ai-ml-journey](https://github.com/Codewhizz01/ai-ml-journey) — my AI/ML learning log and projects
 - [divya-bora-portfolio](https://github.com/Codewhizz01/divya-bora-portfolio) — my personal portfolio website
